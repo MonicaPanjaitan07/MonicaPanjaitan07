@@ -14,10 +14,14 @@ Right now I'm looking for an internship where I can keep learning and work on re
 
 ---
 
-## <img src="./assets/icon-cube.svg" width="24" height="24" align="center" /> Contribution Skyline
+## <img src="./assets/icon-joystick.svg" width="24" height="24" align="center" /> Contribution Tetris
 
 <div align="center">
-  <img src="./profile-3d-contrib/profile-3d-monica.svg" alt="3D contribution graph" width="100%"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MonicaPanjaitan07/MonicaPanjaitan07/output/tetris-contribution-graph-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MonicaPanjaitan07/MonicaPanjaitan07/output/tetris-contribution-graph.svg">
+    <img alt="Tetris contribution graph" src="https://raw.githubusercontent.com/MonicaPanjaitan07/MonicaPanjaitan07/output/tetris-contribution-graph.svg" width="100%"/>
+  </picture>
 </div>
 
 ---
