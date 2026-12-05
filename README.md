@@ -2,11 +2,11 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a5f,50:4f7cac,100:f9a8d4&height=170&section=header&text=Hi,%20I'm%20Monica%20Panjaitan&fontSize=44&fontColor=ffffff&fontAlignY=42&animation=twinkling" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=1000&color=4F7CAC&center=true&vCenter=true&width=600&height=45&lines=I'm+a+Web+Developer;I'm+a+UI%2FUX+Designer;I'm+a+Software+QA+Enthusiast" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=1000&color=4F7CAC&center=true&vCenter=true&width=600&height=45&lines=Full-Stack+Developer;UI%2FUX+Designer;Software+Quality+Assurance" alt="Typing SVG" />
 
 <p align="center">
-I'm an Information Technology student at Del Institute of Technology, interested in web development, UI/UX design, and software testing.
-Most of my projects are web apps that I design in Figma, build with Laravel or Next.js, and test with Katalon.
+I'm an Information Technology student at Del Institute of Technology, focused on full-stack development, UI/UX design, and software quality assurance.
+Most of my projects are web apps that I design in Figma, build front to back with Next.js or Laravel, and test with Katalon and Postman.
 Right now I'm looking for an internship where I can keep learning and work on real products.
 </p>
 
@@ -64,6 +64,7 @@ Right now I'm looking for an internship where I can keep learning and work on re
 ![UiPath](https://img.shields.io/badge/UiPath-RPA-FA4616?style=flat-square&logo=uipath&logoColor=white)
 ![Oracle](https://img.shields.io/badge/Oracle%20Database-certified-F80000?style=flat-square&logo=oracle&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-Cloud%20Practitioner-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+![Python](https://img.shields.io/badge/Python-Dicoding-3776AB?style=flat-square&logo=python&logoColor=white)
 
 ---
 
