@@ -1,0 +1,20 @@
+{
+  "type": "normal",
+  "fileName": "profile-3d-monica.svg",
+  "backgroundColor": "#ffffff",
+  "foregroundColor": "#1f2328",
+  "strongColor": "#d16ba5",
+  "weakColor": "#8c959f",
+  "radarColor": "#4f7cac",
+  "growingAnimation": true,
+  "contribColors": ["#e9eef5", "#bcd4ee", "#7fa9d9", "#4f7cac", "#e88bbd"],
+  "darkMode": {
+    "type": "normal",
+    "backgroundColor": "#0d1117",
+    "foregroundColor": "#e6edf3",
+    "strongColor": "#f9a8d4",
+    "weakColor": "#8b949e",
+    "radarColor": "#93c5fd",
+    "contribColors": ["#1b2333", "#1e3a5f", "#2f6aa8", "#5b95cc", "#f9a8d4"]
+  }
+}
