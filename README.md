@@ -10,28 +10,19 @@ Most of my projects are web apps that I design in Figma, build front to back wit
 Right now I'm looking for an internship where I can keep learning and work on real products.
 </p>
 
-<a href="https://lestari-two.vercel.app"><img src="https://img.shields.io/badge/Portfolio-lestari--two.vercel.app-4f7cac?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio"/></a>
-<a href="https://www.linkedin.com/in/monica-putri-lestari-panjaitan-b600b7372"><img src="https://img.shields.io/badge/LinkedIn-Monica%20Panjaitan-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="https://instagram.com/lestariiipjtan"><img src="https://img.shields.io/badge/Instagram-@lestariiipjtan-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram"/></a>
-<a href="mailto:monikaapanjaitan07@gmail.com"><img src="https://img.shields.io/badge/Email-monikaapanjaitan07-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
-
 </div>
 
 ---
 
-## Contribution Snake
+## <img src="./assets/icon-cube.svg" width="24" height="24" align="center" /> Contribution Skyline
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MonicaPanjaitan07/MonicaPanjaitan07/output/github-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MonicaPanjaitan07/MonicaPanjaitan07/output/github-snake.svg">
-    <img alt="Contribution snake" src="https://raw.githubusercontent.com/MonicaPanjaitan07/MonicaPanjaitan07/output/github-snake.svg" width="100%"/>
-  </picture>
+  <img src="./profile-3d-contrib/profile-3d-monica.svg" alt="3D contribution graph" width="100%"/>
 </div>
 
 ---
 
-## GitHub Stats
+## <img src="./assets/icon-chart.svg" width="24" height="24" align="center" /> GitHub Stats
 
 <table width="100%">
   <tr>
@@ -50,25 +41,24 @@ Right now I'm looking for an internship where I can keep learning and work on re
 
 ---
 
-## Tech Stack
+## <img src="./assets/icon-stack.svg" width="24" height="24" align="center" /> Tech Stack
 
-**Core Tech Stack**
+**Build**
 
-![Web](https://skillicons.dev/icons?i=laravel,php,html,css,js,ts,react,nextjs,tailwind,mysql,postgres)
+![Build](https://skillicons.dev/icons?i=nextjs,react,ts,js,laravel,php,tailwind,html,css,mysql,postgres,py)
 
-**Tools**
+**Design & Test**
 
-![Tools](https://skillicons.dev/icons?i=figma,vscode,git,github,vercel,postman)
+![Design and Test](https://skillicons.dev/icons?i=figma,postman,vscode,git,github,vercel)
 
-![Katalon](https://img.shields.io/badge/Katalon%20Studio-testing-2E8B57?style=flat-square)
+![Katalon](https://img.shields.io/badge/Katalon%20Studio-UI%20testing-2E8B57?style=flat-square)
 ![UiPath](https://img.shields.io/badge/UiPath-RPA-FA4616?style=flat-square&logo=uipath&logoColor=white)
-![Oracle](https://img.shields.io/badge/Oracle%20Database-certified-F80000?style=flat-square&logo=oracle&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-Cloud%20Practitioner-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
-![Python](https://img.shields.io/badge/Python-Dicoding-3776AB?style=flat-square&logo=python&logoColor=white)
+![Oracle](https://img.shields.io/badge/Oracle-OCI%20AI%20%26%20Database-F80000?style=flat-square&logo=oracle&logoColor=white)
 
 ---
 
-## Featured Projects
+## <img src="./assets/icon-folder.svg" width="24" height="24" align="center" /> Featured Projects
 
 | Project | What it is | Links |
 |---|---|---|
@@ -78,6 +68,16 @@ Right now I'm looking for an internship where I can keep learning and work on re
 | **Web Firman Taylor** | Final project: order tailoring online instead of queueing at the shop. | [Demo](https://lestari-two.vercel.app/demo/firman-taylor/index.html) · [Repo](https://github.com/MonicaPanjaitan07/web-firman-taylor) |
 
 ---
+
+## <img src="./assets/icon-hello.svg" width="24" height="24" align="center" /> Say Hi
+
+<div align="center">
+  <a href="https://lestari-two.vercel.app"><img src="./assets/connect-portfolio.svg" width="290" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/monica-putri-lestari-panjaitan-b600b7372"><img src="./assets/connect-linkedin.svg" width="290" alt="LinkedIn" /></a>
+  <br/>
+  <a href="https://instagram.com/lestariiipjtan"><img src="./assets/connect-instagram.svg" width="290" alt="Instagram" /></a>
+  <a href="mailto:monikaapanjaitan07@gmail.com"><img src="./assets/connect-email.svg" width="290" alt="Email" /></a>
+</div>
 
 <div align="center">
 
